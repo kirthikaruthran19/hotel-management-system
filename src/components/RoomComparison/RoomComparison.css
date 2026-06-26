@@ -1,0 +1,72 @@
+.room-comparison-section {
+  padding: 40px 20px 80px;
+  background: #ffffff;
+}
+
+.room-comparison-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.comparison-title {
+  text-align: center;
+  color: #07111f;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th {
+  background: #f8f9fb;
+  color: #07111f;
+  padding: 16px;
+  border: 1px solid #ececec;
+}
+
+td {
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #ececec;
+}
+
+.popular-row {
+  background: #fffdf5;
+}
+
+.yes {
+  color: #2e7d32;
+  font-size: 18px;
+}
+
+.no {
+  color: #e53935;
+  font-size: 18px;
+}
+
+.select-btn {
+  background: white;
+  border: 2px solid #d4af37;
+  color: #07111f;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.selected-btn {
+  background: #07111f;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}

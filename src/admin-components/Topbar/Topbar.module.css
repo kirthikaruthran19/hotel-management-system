@@ -1,0 +1,187 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+
+  border-radius: 20px;
+  padding: 20px 25px;
+
+  margin-bottom: 25px;
+}
+
+.leftSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.pageTitle {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.welcomeText {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+
+  width: 280px;
+  height: 50px;
+
+  background: #1f2937;
+  border-radius: 12px;
+
+  padding: 0 15px;
+}
+
+.searchIcon {
+  color: #9ca3af;
+  font-size: 22px;
+}
+
+.searchBox input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: white;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.searchBox input::placeholder {
+  color: #9ca3af;
+}
+
+.notificationBtn {
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  cursor: pointer;
+
+  background: #1f2937;
+  color: #d4af37;
+
+  border-radius: 12px;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+}
+
+.notificationBadge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+
+  width: 20px;
+  height: 20px;
+
+  background: #ef4444;
+  color: white;
+
+  border-radius: 50%;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profileImage {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  background: #d4af37;
+  color: #111827;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileInfo h4 {
+  color: white;
+  margin: 0;
+  font-size: 15px;
+}
+
+.profileInfo span {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .topbar {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .rightSection {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .searchBox {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .pageTitle {
+    font-size: 24px;
+  }
+
+  .rightSection {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .searchBox {
+    width: 100%;
+  }
+
+  .profileInfo {
+    display: none;
+  }
+}

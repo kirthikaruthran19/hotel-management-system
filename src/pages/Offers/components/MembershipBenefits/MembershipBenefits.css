@@ -1,0 +1,56 @@
+.membership-benefits {
+  background: #020a1e;
+  padding: 0 8% 100px;
+}
+
+.membership-banner {
+  border-radius: 20px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.membership-overlay {
+  padding: 60px;
+  background: rgba(2, 10, 30, 0.35);
+}
+
+.membership-content {
+  max-width: 500px;
+}
+
+.membership-content h2 {
+  color: #d4af37;
+  font-size: 38px;
+  margin-bottom: 25px;
+  font-family: "Playfair Display", serif;
+}
+
+.membership-content ul {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.membership-content li {
+  color: white;
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+.membership-content button {
+  background: #d4af37;
+  color: #020a1e;
+  border: none;
+  padding: 16px 35px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 15px;
+}
+@media (max-width: 768px) {
+  .membership-content button {
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,109 @@
+/* =====================================================
+   GALLERY CATEGORIES SECTION
+===================================================== */
+
+.gallery-categories-section {
+  background: #081738;
+  padding: 20px 5% 40px;
+}
+
+/* =====================================================
+   CATEGORY TABS
+===================================================== */
+
+.gallery-tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.gallery-tabs button {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(212, 175, 55, 0.35);
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  outline: none;
+}
+
+/* =====================================================
+   HOVER
+===================================================== */
+
+.gallery-tabs button:hover {
+  background: #d4af37;
+  color: #081738;
+  border-color: #d4af37;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
+}
+
+/* =====================================================
+   ACTIVE BUTTON
+===================================================== */
+
+.gallery-tabs button.active {
+  background: linear-gradient(135deg, #d4af37, #f4d35e);
+  color: #081738;
+  border-color: #d4af37;
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+}
+
+/* =====================================================
+   KEYBOARD ACCESSIBILITY
+===================================================== */
+
+.gallery-tabs button:focus-visible {
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.4);
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+  .gallery-categories-section {
+    padding: 20px;
+  }
+
+  .gallery-tabs {
+    gap: 12px;
+  }
+
+  .gallery-tabs button {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  .gallery-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .gallery-tabs button {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+}

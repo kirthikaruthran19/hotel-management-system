@@ -1,0 +1,195 @@
+/* ===================================
+   CONTACT INFO SECTION
+=================================== */
+
+.contact-info {
+  padding: 60px 8% 50px;
+  background: #ffffff;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* ===================================
+   CARD
+=================================== */
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 12px;
+
+  padding: 25px 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  text-align: center;
+
+  min-height: 280px;
+
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+}
+
+.contact-card * {
+  text-align: center;
+}
+
+/* ===================================
+   ICON
+=================================== */
+
+.contact-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 42px;
+  color: #d4af37;
+
+  margin-bottom: 15px;
+}
+
+/* ===================================
+   TITLE
+=================================== */
+
+.contact-card h3 {
+  font-size: 24px;
+  color: #020a1e;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* ===================================
+   DIVIDER
+=================================== */
+
+.contact-divider {
+  width: 45px;
+  height: 2px;
+  background: #d4af37;
+  margin: 8px auto 18px;
+}
+/* ===================================
+   CONTENT
+=================================== */
+
+.contact-card p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 0.5;
+  color: #666666;
+}
+
+/* ===================================
+   LAPTOP
+=================================== */
+
+@media (max-width: 1200px) {
+  .contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media (max-width: 992px) {
+  .contact-info {
+    padding: 50px 6% 40px;
+  }
+
+  .contact-info-grid {
+    gap: 20px;
+  }
+
+  .contact-card {
+    min-height: 260px;
+    padding: 30px 20px;
+  }
+
+  .contact-card h3 {
+    font-size: 22px;
+  }
+
+  .contact-icon {
+    font-size: 38px;
+  }
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+  .contact-info {
+    padding: 40px 5% 30px;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .contact-card {
+    min-height: auto;
+    padding: 28px 20px;
+  }
+
+  .contact-icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+
+  .contact-card h3 {
+    font-size: 22px;
+  }
+
+  .contact-card p {
+    font-size: 14px;
+  }
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media (max-width: 480px) {
+  .contact-info {
+    padding: 35px 4% 25px;
+  }
+
+  .contact-card {
+    padding: 25px 18px;
+  }
+
+  .contact-icon {
+    font-size: 32px;
+  }
+
+  .contact-card h3 {
+    font-size: 20px;
+  }
+
+  .contact-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .contact-divider {
+    width: 40px;
+  }
+}

@@ -1,0 +1,147 @@
+/* ==========================================
+   RECENT REFUNDS CARD
+========================================== */
+
+.refundsCard {
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.cardHeader h3 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.viewAll {
+  border: none;
+  background: transparent;
+
+  color: #fbbf24;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.viewAll:hover {
+  color: #ffffff;
+}
+
+/* ==========================================
+   REFUND LIST
+========================================== */
+
+.refundList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.refundItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  background: #0f172a;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.refundLeft {
+  display: flex;
+  gap: 12px;
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.refundInfo h4 {
+  color: #ffffff;
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
+.refundInfo p {
+  color: #e2e8f0;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.refundInfo span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.amount {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.refundButton {
+  width: 100%;
+  margin-top: 18px;
+
+  border: 1px solid #d4af37;
+  background: transparent;
+  color: #fbbf24;
+
+  padding: 12px;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  transition: 0.3s;
+}
+
+.refundButton:hover {
+  background: #d4af37;
+  color: #07111f;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .refundItem {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .amount {
+    padding-left: 52px;
+  }
+}

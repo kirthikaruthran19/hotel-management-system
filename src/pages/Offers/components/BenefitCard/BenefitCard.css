@@ -1,0 +1,33 @@
+.benefit-card {
+  background: #081120;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 18px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+}
+
+.benefit-card-icon {
+  font-size: 50px;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.benefit-card-title {
+  color: #d4af37;
+  font-size: 25px;
+  margin-bottom: 15px;
+  font-family: "Playfair Display", serif;
+}
+
+.benefit-card-description {
+  color: #cbd5e1;
+  line-height: 1.5;
+  font-size: 18px;
+}

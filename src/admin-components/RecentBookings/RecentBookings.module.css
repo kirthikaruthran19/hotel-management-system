@@ -1,0 +1,140 @@
+.recentBookings {
+  width: 100%;
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 20px;
+  padding: 24px;
+  margin-top: 25px;
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+}
+
+.viewAllBtn {
+  border: none;
+  outline: none;
+  background: #d4af37;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.viewAllBtn:hover {
+  background: #c29d27;
+}
+
+.tableContainer {
+  width: 100%;
+}
+
+.bookingsTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.bookingsTable thead tr {
+  background: #1f2937;
+}
+
+.bookingsTable th {
+    background: #111827;
+  color: #ffffff;
+  border: 1px solid #374151;
+  
+  padding: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  
+}
+
+.bookingsTable td {
+  background: #111827;
+  color: #ffffff;
+  padding: 18px;
+  text-align: center;
+  border: 1px solid #374151;
+}
+
+.bookingsTable tbody tr {
+  transition: 0.3s;
+}
+
+.bookingsTable tbody tr:hover {
+  background: rgba(212, 175, 55, 0.05);
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pending {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+}
+
+.confirmed {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.checkedIn {
+  background: rgba(59, 130, 246, 0.15);
+  color: #3b82f6;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .recentBookings {
+    padding: 18px;
+  }
+
+  .tableContainer {
+    overflow-x: auto;
+  }
+
+  .bookingsTable {
+    min-width: 700px;
+  }
+
+  .viewAllBtn {
+    width: 100%;
+  }
+}

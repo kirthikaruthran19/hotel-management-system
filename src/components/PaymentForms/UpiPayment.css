@@ -1,0 +1,124 @@
+.upi-payment-form{
+
+    margin-top:20px;
+    padding:20px;
+
+    border:1px solid #e5e5e5;
+    border-radius:10px;
+
+    background:#fff;
+
+}
+
+.upi-payment-form h3{
+
+    margin-bottom:20px;
+
+}
+
+.upi-payment-field{
+
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+
+}
+
+.upi-payment-field input{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+.upi-payment-form small{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#777;
+
+}
+
+.upi-verify-btn{
+
+    margin-top:20px;
+
+    padding:12px 24px;
+
+    background:#d4af37;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.upi-verify-btn:hover{
+
+    background:#b68d17;
+
+}
+
+.upi-success{
+
+    margin-top:15px;
+
+    color:#198754;
+
+    font-weight:700;
+
+}
+
+.upi-error{
+
+    margin-top:15px;
+
+    color:#dc3545;
+
+    font-weight:700;
+
+}
+
+.upi-pay-btn{
+
+    margin-top:15px;
+
+    width:100%;
+
+    padding:14px;
+
+    background:#0d6efd;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+.upi-pay-btn:disabled{
+
+    background:#bdbdbd;
+
+    cursor:not-allowed;
+
+}

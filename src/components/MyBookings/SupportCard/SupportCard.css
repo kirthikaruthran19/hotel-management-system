@@ -1,0 +1,75 @@
+.booking-support-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 25px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.booking-support-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.booking-support-header svg {
+  font-size: 2rem;
+  color: #d4af37;
+}
+
+.booking-support-title {
+  color: #07111f;
+  font-size: 1.25rem;
+  margin-bottom: 5px;
+}
+
+.booking-support-subtitle {
+  color: #777777;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.booking-support-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-support-btn {
+  height: 50px;
+
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.booking-support-btn svg {
+  color: #d4af37;
+}
+
+.booking-support-btn:hover {
+  background: #07111f;
+  color: #ffffff;
+}
+
+.booking-support-btn:hover svg {
+  color: #d4af37;
+}
+
+@media (max-width: 768px) {
+  .booking-support-card {
+    padding: 20px;
+  }
+}

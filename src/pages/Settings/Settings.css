@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap');
+
+/* ==========================
+   SETTINGS PAGE
+========================== */
+
+.settings-page {
+    background: #f8f8f8;
+    min-height: 100vh;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.settings-hero {
+    height: 280px;
+
+    background:
+        linear-gradient(rgba(7, 17, 31, 0.35),
+            rgba(7, 17, 31, 0.35)),
+        url("../../assets/images/settings/settings-banner.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+}
+
+.settings-overlay {
+    width: 100%;
+}
+
+.settings-hero-content {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+    font-size: 22px;
+}
+
+.settings-hero-content h1 {
+    font-family: "Cinzel", serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #d4af37;
+}
+
+.settings-user-box {
+    text-align: right;
+}
+
+.settings-user-box h3 {
+    margin-top: 5px;
+    color: #d4af37;
+    font-size: 20px;
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.settings-container {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: 60px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.settings-card {
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.settings-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    margin-bottom: 20px;
+
+    color: #07111f;
+}
+
+.settings-subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* ==========================
+   ITEMS
+========================== */
+
+.setting-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px;
+    margin-bottom: 15px;
+
+    border: 1px solid #eee;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.setting-item:hover {
+    transform: translateY(-3px);
+}
+
+.setting-item svg {
+    font-size: 22px;
+    color: #d4af37;
+}
+
+.setting-item h4 {
+    margin-bottom: 4px;
+}
+
+.setting-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ==========================
+   THEME
+========================== */
+
+.theme-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.theme-option {
+    border: 2px solid #e5e5e5;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    cursor: pointer;
+}
+
+.theme-option svg {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.active-theme {
+    border-color: #d4af37;
+    background: #fffaf0;
+}
+
+/* ==========================
+   SESSION
+========================== */
+
+.active-session {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.session-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 12px;
+}
+
+/* ==========================
+   DANGER ZONE
+========================== */
+
+.danger-zone {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: 0 auto 80px;
+}
+
+.danger-zone h2 {
+    color: #d32f2f;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.danger-card {
+    background: white;
+
+    border: 2px solid #ffd4d4;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.danger-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.danger-left svg {
+    color: red;
+    font-size: 28px;
+}
+
+.delete-btn {
+    background: white;
+    color: red;
+
+    border: 2px solid red;
+
+    padding: 12px 25px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+
+    .settings-container {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-hero-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .settings-user-box {
+        text-align: center;
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px) {
+
+    .settings-hero {
+        height: 220px;
+    }
+
+    .settings-hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .theme-section {
+        grid-template-columns: 1fr;
+    }
+
+    .danger-card {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .danger-left {
+        flex-direction: column;
+    }
+
+    .delete-btn {
+        width: 100%;
+    }
+
+}
+
+.theme-toggle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.switch {
+    position: relative;
+    width: 60px;
+    height: 32px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #ccc;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 24px;
+    height: 24px;
+
+    left: 4px;
+    top: 4px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    transition: 0.3s;
+}
+
+.switch input:checked+.slider {
+    background: #d4af37;
+}
+
+.switch input:checked+.slider::before {
+    transform: translateX(28px);
+}

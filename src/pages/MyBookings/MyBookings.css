@@ -1,0 +1,56 @@
+.my-bookings-page {
+  min-height: 100vh;
+  background: #f8f9fb;
+}
+
+.my-bookings-container {
+  width: 100%;
+  padding-bottom: 80px;
+}
+
+/* Remove default spacing issues */
+.my-bookings-page section {
+  box-sizing: border-box;
+}
+
+/* Smooth page appearance */
+.my-bookings-page {
+  animation: myBookingsFadeIn 0.4s ease;
+}
+
+@keyframes myBookingsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .my-bookings-container {
+    padding-bottom: 60px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .my-bookings-page {
+    overflow-x: hidden;
+  }
+
+  .my-bookings-container {
+    padding-bottom: 50px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .my-bookings-container {
+    padding-bottom: 40px;
+  }
+}

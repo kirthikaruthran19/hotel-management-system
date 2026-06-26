@@ -1,0 +1,833 @@
+/* =====================================================
+   GRAND PALACE ROOM CARD
+   PART 2A - CONTAINER, IMAGE, CATEGORY, WISHLIST
+===================================================== */
+
+/* ==========================
+   CARD CONTAINER
+========================== */
+
+.gp-room-card{
+
+    position:relative;
+
+    display:flex;
+    flex-direction:column;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    background:
+    linear-gradient(
+        180deg,
+        rgba(9,18,35,.98),
+        rgba(5,10,20,.98)
+    );
+
+    border:1px solid
+    rgba(212,175,55,.22);
+
+    backdrop-filter:blur(14px);
+
+    transition:
+    transform .4s ease,
+    box-shadow .4s ease,
+    border-color .4s ease;
+
+    box-shadow:
+    0 15px 45px
+    rgba(0,0,0,.35);
+}
+
+.gp-room-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    border-color:#d4af37;
+
+    box-shadow:
+    0 25px 60px
+    rgba(0,0,0,.55);
+}
+
+/* ==========================
+   IMAGE WRAPPER
+========================== */
+
+.gp-room-image-wrapper{
+
+    position:relative;
+
+    overflow:hidden;
+
+    width:100%;
+
+    height:280px;
+
+    background:#081738;
+}
+
+/* ==========================
+   ROOM IMAGE
+========================== */
+
+.gp-room-image{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:
+    transform .7s ease,
+    filter .7s ease;
+}
+
+.gp-room-card:hover
+.gp-room-image{
+
+    transform:scale(1.08);
+
+    filter:brightness(1.08);
+}
+
+/* ==========================
+   IMAGE OVERLAY
+========================== */
+
+.gp-room-image-wrapper::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    height:90px;
+
+    background:
+    linear-gradient(
+        to top,
+        rgba(0,0,0,.55),
+        transparent
+    );
+
+    pointer-events:none;
+}
+
+/* ==========================
+   CATEGORY BADGE
+========================== */
+
+.gp-room-category{
+
+    position:absolute;
+
+    top:18px;
+    left:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:
+    8px 18px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #d4af37,
+        #b88a1b
+    );
+
+    color:#081738;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    text-transform:uppercase;
+
+    z-index:5;
+
+    box-shadow:
+    0 8px 20px
+    rgba(212,175,55,.35);
+}
+
+/* ==========================
+   WISHLIST BUTTON
+========================== */
+
+.gp-room-wishlist{
+
+    position:absolute;
+
+    top:18px;
+    right:18px;
+
+    width:48px;
+    height:48px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:
+    rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    color:#ffffff;
+
+    cursor:pointer;
+
+    z-index:5;
+
+    transition:
+    all .35s ease;
+}
+
+.gp-room-wishlist svg{
+
+    font-size:18px;
+}
+
+.gp-room-wishlist:hover{
+
+    transform:
+    scale(1.08);
+
+    background:#d4af37;
+
+    color:#081738;
+}
+
+.gp-room-wishlist.active{
+
+    background:#d4af37;
+
+    color:#081738;
+}
+
+/* ==========================
+   IMAGE RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+    .gp-room-image-wrapper{
+
+        height:250px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .gp-room-image-wrapper{
+
+        height:230px;
+    }
+
+    .gp-room-category{
+
+        font-size:12px;
+
+        padding:
+        7px 16px;
+    }
+
+    .gp-room-wishlist{
+
+        width:44px;
+        height:44px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .gp-room-image-wrapper{
+
+        height:210px;
+    }
+
+}
+
+/* =====================================================
+   GRAND PALACE ROOM CARD
+   PART 2B - CONTENT, RATING, TITLE,
+   DESCRIPTION, FEATURES, AMENITIES
+===================================================== */
+
+/* ==========================
+   CONTENT
+========================== */
+
+.gp-room-content{
+
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:26px;
+
+    background:transparent;
+}
+
+/* ==========================
+   RATING
+========================== */
+
+.gp-room-rating{
+
+    display:flex;
+    align-items:center;
+
+    gap:8px;
+
+    margin-bottom:15px;
+
+    color:#d4af37;
+
+    font-size:15px;
+
+    font-weight:600;
+}
+
+.gp-room-rating svg{
+
+    font-size:16px;
+
+    color:#ffd700;
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.gp-room-title{
+
+    margin:0 0 14px;
+
+    color:#ffffff;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    line-height:1.3;
+}
+
+/* ==========================
+   DESCRIPTION
+========================== */
+
+.gp-room-description{
+
+    margin:0;
+
+    min-height:88px;
+
+    color:#c8d0dc;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    margin-bottom:24px;
+}
+
+/* ==========================
+   FEATURES
+========================== */
+
+.gp-room-features{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:15px;
+
+    padding:18px 0;
+
+    margin-bottom:24px;
+
+    border-top:1px solid
+    rgba(255,255,255,.08);
+
+    border-bottom:1px solid
+    rgba(255,255,255,.08);
+}
+
+.gp-room-feature{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:10px;
+
+    text-align:center;
+}
+
+.gp-room-feature svg{
+
+    font-size:20px;
+
+    color:#d4af37;
+}
+
+.gp-room-feature span{
+
+    color:#ffffff;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    line-height:1.5;
+}
+
+/* ==========================
+   AMENITIES
+========================== */
+
+.gp-room-amenities{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:24px;
+}
+
+.gp-room-amenity{
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    background:
+    rgba(212,175,55,.12);
+
+    border:1px solid
+    rgba(212,175,55,.18);
+
+    color:#d4af37;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.gp-room-amenity:hover{
+
+    background:#d4af37;
+
+    color:#081738;
+
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:992px){
+
+    .gp-room-content{
+
+        padding:22px;
+    }
+
+    .gp-room-title{
+
+        font-size:24px;
+    }
+
+    .gp-room-features{
+
+        gap:12px;
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .gp-room-content{
+
+        padding:20px;
+    }
+
+    .gp-room-title{
+
+        font-size:22px;
+    }
+
+    .gp-room-description{
+
+        min-height:auto;
+
+        margin-bottom:20px;
+    }
+
+    .gp-room-features{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+    }
+
+    .gp-room-feature{
+
+        flex-direction:row;
+
+        justify-content:flex-start;
+
+        text-align:left;
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media(max-width:480px){
+
+    .gp-room-content{
+
+        padding:18px;
+    }
+
+    .gp-room-title{
+
+        font-size:20px;
+    }
+
+    .gp-room-description{
+
+        font-size:14px;
+    }
+
+    .gp-room-amenity{
+
+        font-size:11px;
+
+        padding:7px 12px;
+    }
+
+}
+
+/* =====================================================
+   GRAND PALACE ROOM CARD
+   PART 2C - FOOTER, PRICE, BUTTONS
+===================================================== */
+
+/* ==========================
+   FOOTER
+========================== */
+
+.gp-room-footer{
+
+    margin-top:auto;
+
+    padding-top:22px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+/* ==========================
+   PRICE
+========================== */
+
+.gp-room-price{
+
+    margin-bottom:22px;
+}
+
+.gp-room-price-label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#9ca3af;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+}
+
+.gp-room-price-value{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:6px;
+
+    margin:0;
+
+    color:#d4af37;
+
+    font-size:38px;
+
+    font-weight:700;
+
+    line-height:1;
+}
+
+.gp-room-price-value small{
+
+    margin-bottom:4px;
+
+    color:#ffffff;
+
+    font-size:15px;
+
+    font-weight:500;
+}
+
+/* ==========================
+   BUTTON AREA
+========================== */
+
+.gp-room-buttons{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:12px;
+}
+
+/* ==========================
+   COMMON BUTTON
+========================== */
+
+.gp-room-details-btn,
+.gp-room-book-btn{
+
+    height:50px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    transition:all .35s ease;
+}
+
+/* ==========================
+   DETAILS BUTTON
+========================== */
+
+.gp-room-details-btn{
+
+    background:transparent;
+
+    color:#d4af37;
+
+    border:2px solid #d4af37;
+}
+
+.gp-room-details-btn:hover{
+
+    background:#d4af37;
+
+    color:#081738;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(212,175,55,.30);
+}
+
+/* ==========================
+   BOOK BUTTON
+========================== */
+
+.gp-room-book-btn{
+
+    background:
+    linear-gradient(
+        135deg,
+        #d4af37,
+        #b88a1b
+    );
+
+    color:#081738;
+}
+
+.gp-room-book-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(212,175,55,.35);
+
+    filter:brightness(1.05);
+}
+
+/* ==========================
+   ACTIVE BUTTON
+========================== */
+
+.gp-room-details-btn:active,
+.gp-room-book-btn:active{
+
+    transform:scale(.98);
+}
+
+/* ==========================
+   CARD HOVER EFFECTS
+========================== */
+
+.gp-room-card:hover .gp-room-title{
+
+    color:#d4af37;
+}
+
+.gp-room-card:hover .gp-room-price-value{
+
+    transform:scale(1.03);
+
+    transition:.35s ease;
+}
+
+.gp-room-card:hover .gp-room-amenity{
+
+    border-color:rgba(212,175,55,.4);
+}
+
+/* ==========================
+   LARGE DESKTOP
+========================== */
+
+@media (min-width:1400px){
+
+    .gp-room-content{
+
+        padding:30px;
+    }
+
+    .gp-room-price-value{
+
+        font-size:42px;
+    }
+
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:992px){
+
+    .gp-room-buttons{
+
+        grid-template-columns:1fr;
+    }
+
+    .gp-room-price-value{
+
+        font-size:34px;
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    .gp-room-footer{
+
+        padding-top:20px;
+    }
+
+    .gp-room-price{
+
+        margin-bottom:18px;
+    }
+
+    .gp-room-price-value{
+
+        font-size:30px;
+    }
+
+    .gp-room-details-btn,
+    .gp-room-book-btn{
+
+        height:48px;
+
+        font-size:14px;
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width:480px){
+
+    .gp-room-buttons{
+
+        gap:10px;
+    }
+
+    .gp-room-price-value{
+
+        font-size:26px;
+    }
+
+    .gp-room-details-btn,
+    .gp-room-book-btn{
+
+        height:46px;
+
+        font-size:13px;
+    }
+
+}

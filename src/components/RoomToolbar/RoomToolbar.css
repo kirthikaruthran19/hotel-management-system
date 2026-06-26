@@ -1,0 +1,163 @@
+.room-toolbar {
+
+    background: rgba(5,10,20,0.95);
+
+    border: 1px solid rgba(212,175,55,0.35);
+
+    border-radius: 16px;
+
+    padding: 18px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* LEFT */
+
+.toolbar-info {
+
+    color: white;
+
+    font-size: 15px;
+}
+
+.toolbar-info span {
+
+    color: #d4af37;
+    font-weight: 700;
+}
+
+/* RIGHT */
+
+.toolbar-actions {
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+/* SORT BOX */
+
+.sort-box {
+
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 15px;
+
+    border: 1px solid rgba(212,175,55,0.25);
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.03);
+}
+
+.toolbar-icon {
+
+    color: #d4af37;
+}
+
+.sort-box select {
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.sort-box option {
+
+    color: black;
+}
+
+/* GRID / LIST */
+
+.view-toggle {
+
+    display: flex;
+
+    border: 1px solid rgba(212,175,55,0.25);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.view-toggle button {
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.view-toggle button:hover {
+
+    background: rgba(212,175,55,0.15);
+}
+
+.view-toggle button.active {
+
+    background: #d4af37;
+
+    color: #111827;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .room-toolbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        align-items: stretch;
+    }
+
+    .toolbar-actions {
+
+        flex-direction: column;
+    }
+
+    .sort-box {
+
+        width: 100%;
+    }
+
+    .sort-box select {
+
+        width: 100%;
+    }
+
+    .view-toggle {
+
+        justify-content: center;
+    }
+}

@@ -1,0 +1,122 @@
+.why-choose-us {
+  background: linear-gradient(
+      rgba(4, 14, 35, 0.9),
+      rgba(4, 14, 35, 0.9)
+    ),
+    url("../../../../assets/images/facilities/facilities-heros.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  padding: 100px 5%;
+}
+
+.why-overlay {
+  max-width: 1400px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.why-badge {
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.why-badge::before,
+.why-badge::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #d4af37;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+
+.why-left h2 {
+  color: white;
+  font-size: 3rem;
+  line-height: 1.3;
+  margin-bottom: 25px;
+  font-family: "Playfair Display", serif;
+}
+
+.why-left p {
+  color: #d8d8d8;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+.why-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.feature-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.feature-card svg {
+  font-size: 2.5rem;
+  color: #d4af37;
+  min-width: 50px;
+}
+
+.feature-card h3 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.feature-card p {
+  color: #d8d8d8;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .why-overlay {
+    grid-template-columns: 1fr;
+  }
+
+  .why-left {
+    text-align: center;
+  }
+
+  .why-left p {
+    margin: auto;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .why-right {
+    grid-template-columns: 1fr;
+  }
+
+  .why-left h2 {
+    font-size: 2.2rem;
+  }
+
+  .feature-card {
+    text-align: left;
+  }
+}

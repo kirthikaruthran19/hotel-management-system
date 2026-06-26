@@ -1,0 +1,114 @@
+/* ==========================================
+   PAYMENTS PAGE LAYOUT
+========================================== */
+
+.paymentsLayout {
+  display: flex;
+  min-height: 100vh;
+  background: #07111f;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.paymentsMain {
+  flex: 1;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   TABLE SECTION
+========================================== */
+
+.tableSection {
+  margin-top: 24px;
+}
+
+/* ==========================================
+   BOTTOM CARDS SECTION
+========================================== */
+
+.bottomCards {
+  margin-top: 24px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+/* ==========================================
+   FUTURE REPORT CARD
+========================================== */
+
+.futureCard {
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.futureCard h3 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.reportItem {
+  padding: 12px;
+  margin-bottom: 12px;
+
+  background: #0f172a;
+
+  border: 1px solid rgba(212, 175, 55, 0.1);
+
+  border-radius: 10px;
+
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.reportItem:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   LARGE TABLET
+========================================== */
+
+@media (max-width: 1400px) {
+  .bottomCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 992px) {
+  .bottomCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+  .paymentsMain {
+    padding: 15px;
+  }
+
+  .tableSection {
+    margin-top: 15px;
+  }
+
+  .bottomCards {
+    margin-top: 15px;
+    gap: 15px;
+  }
+}

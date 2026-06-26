@@ -1,0 +1,55 @@
+.booking-filters {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+
+  background: #ffffff;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.booking-search-box {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  border: 1px solid #dddddd;
+
+  border-radius: 10px;
+
+  padding: 0 15px;
+}
+
+.booking-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  height: 50px;
+}
+
+.booking-filter-select,
+.booking-sort-select {
+  height: 50px;
+
+  border: 1px solid #dddddd;
+
+  border-radius: 10px;
+
+  padding: 0 15px;
+}
+
+@media (max-width: 768px) {
+  .booking-filters {
+    grid-template-columns: 1fr;
+  }
+}

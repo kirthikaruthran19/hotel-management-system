@@ -1,0 +1,258 @@
+.modal-overlay {
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(8px);
+}
+
+.room-modal {
+
+    width: 100%;
+    max-width: 1100px;
+
+    background: #081018;
+
+    border: 1px solid rgba(212,175,55,0.3);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.close-btn {
+
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #d4af37;
+
+    color: #111827;
+
+    cursor: pointer;
+
+    z-index: 10;
+}
+
+.modal-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.modal-category {
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+
+    background: #d4af37;
+
+    color: #111827;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-weight: 700;
+}
+
+.modal-content {
+
+    padding: 40px;
+
+    color: white;
+}
+
+.modal-rating {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #d4af37;
+
+    margin-bottom: 15px;
+}
+
+.modal-content h2 {
+
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+}
+
+.modal-description {
+
+    color: #cbd5e1;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.modal-features {
+
+    display: flex;
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 30px;
+}
+
+.modal-features div {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #d4af37;
+}
+
+.modal-amenities h3 {
+
+    margin-bottom: 15px;
+}
+
+.amenities-grid {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.amenities-grid div {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #e5e7eb;
+}
+
+.modal-footer {
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-label {
+
+    color: #9ca3af;
+}
+
+.modal-price {
+
+    color: #d4af37;
+
+    font-size: 2rem;
+
+    margin-top: 8px;
+}
+
+.modal-price small {
+
+    color: white;
+
+    font-size: 14px;
+}
+
+.book-now-btn {
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #d4af37;
+
+    color: #111827;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+    .room-modal{
+
+        grid-template-columns:1fr;
+    }
+
+    .modal-image img{
+
+        height:300px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .modal-content{
+
+        padding:25px;
+    }
+
+    .amenities-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .modal-footer{
+
+        flex-direction:column;
+        gap:20px;
+        align-items:flex-start;
+    }
+
+    .book-now-btn{
+
+        width:100%;
+    }
+}

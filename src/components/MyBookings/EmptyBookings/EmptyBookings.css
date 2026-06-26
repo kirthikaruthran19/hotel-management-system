@@ -1,0 +1,85 @@
+.booking-empty-section {
+  width: 100%;
+}
+
+.booking-empty-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 70px 30px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.booking-empty-icon {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 25px;
+
+  border-radius: 50%;
+
+  border: 2px solid #d4af37;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-empty-icon svg {
+  font-size: 2.3rem;
+  color: #d4af37;
+}
+
+.booking-empty-title {
+  color: #07111f;
+  font-size: 2rem;
+
+  margin-bottom: 15px;
+}
+
+.booking-empty-text {
+  max-width: 500px;
+
+  margin: 0 auto 25px;
+
+  color: #777777;
+
+  line-height: 1.8;
+}
+
+.booking-empty-btn {
+  border: none;
+
+  background: #07111f;
+  color: #ffffff;
+
+  padding: 14px 32px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.booking-empty-btn:hover {
+  background: #d4af37;
+}
+
+@media (max-width: 768px) {
+  .booking-empty-card {
+    padding: 50px 20px;
+  }
+
+  .booking-empty-title {
+    font-size: 1.6rem;
+  }
+
+  .booking-empty-text {
+    font-size: 0.95rem;
+  }
+}

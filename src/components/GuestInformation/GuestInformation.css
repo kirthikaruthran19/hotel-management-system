@@ -1,0 +1,100 @@
+.booking-guest-section {
+  padding: 40px 20px;
+}
+
+.booking-guest-container {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 30px;
+  height: 100%;
+}
+
+.booking-guest-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #07111f;
+  font-size: 22px;
+}
+
+.booking-guest-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.booking-guest-full {
+  grid-column: span 2;
+}
+
+.booking-guest-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.booking-guest-field span {
+  color: red;
+}
+
+.booking-guest-input,
+.booking-guest-select {
+  width: 100%;
+  height: 52px;
+
+  border: 1px solid #ddd !important;
+  border-radius: 8px;
+
+  background: white !important;
+  color: #07111f !important;
+
+  padding: 0 15px;
+}
+
+.booking-guest-info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.booking-guest-info-card {
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+
+  padding: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.booking-guest-info-card svg {
+  font-size: 28px;
+  color: #2e7d32;
+}
+
+.booking-guest-info-card h4 {
+  margin-bottom: 5px;
+  color: #07111f;
+}
+
+.booking-guest-info-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .booking-guest-form {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-guest-full {
+    grid-column: auto;
+  }
+
+  .booking-guest-info-cards {
+    grid-template-columns: 1fr;
+  }
+}

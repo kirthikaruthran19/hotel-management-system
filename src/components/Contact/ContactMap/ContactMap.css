@@ -1,0 +1,54 @@
+.contact-map-section {
+  background: #ffffff;
+  padding: 0 8% 60px;
+}
+
+.contact-map-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  overflow: hidden;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-map-image {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .contact-map-section {
+    padding: 0 6% 60px;
+  }
+
+  .contact-map-container iframe {
+    height: 280px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .contact-map-section {
+    padding: 0 5% 50px;
+  }
+
+  .contact-map-container iframe {
+    height: 240px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .contact-map-container iframe {
+    height: 200px;
+  }
+}

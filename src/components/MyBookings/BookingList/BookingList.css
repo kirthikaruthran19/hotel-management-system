@@ -1,0 +1,29 @@
+.booking-list-section {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto 60px;
+}
+
+.booking-list-layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 25px;
+}
+
+.booking-list-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-list-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .booking-list-layout {
+    grid-template-columns: 1fr;
+  }
+}

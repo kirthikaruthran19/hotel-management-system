@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ======================================================
+   HOTEL AMENITIES SECTION
+====================================================== */
+
+.hotel-amenities-section {
+  background:
+    linear-gradient(
+      rgba(0, 12, 32, 0.95),
+      rgba(0, 12, 32, 0.95)
+    ),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 80px 8%;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.hotel-amenities-header {
+  text-align: center;
+  margin-bottom: 60px;
+  font-size: 30px;
+}
+
+.hotel-amenities-subtitle {
+  display: inline-block;
+
+  color: #d4af37;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+.hotel-amenities-title {
+  margin-top: 15px;
+
+  color: #ffffff;
+
+  font-size: 42px;
+  font-weight: 700;
+
+  font-family: "Playfair Display", serif;
+}
+
+.hotel-amenities-divider {
+  width: 110px;
+  height: 4px;
+
+  background: #d4af37;
+
+  border-radius: 50px;
+
+  margin: 20px auto 0;
+}
+
+/* ======================================================
+   GRID
+====================================================== */
+
+.hotel-facilities-grid {
+  display: grid;
+
+  grid-template-columns: repeat(6, 1fr);
+
+  gap: 25px;
+}
+
+/* ======================================================
+   CARD
+====================================================== */
+
+.hotel-facility-card {
+  background: rgba(255, 255, 255, 0.06);
+
+  border: 1px solid rgba(212, 175, 55, 0.15);
+
+  border-radius: 22px;
+
+  padding: 35px 20px;
+
+  text-align: center;
+
+  backdrop-filter: blur(12px);
+
+  transition: all 0.35s ease;
+
+  cursor: pointer;
+}
+
+.hotel-facility-card:hover {
+  transform: translateY(-10px);
+
+  border-color: #d4af37;
+
+  box-shadow: 0 15px 35px rgba(212, 175, 55, 0.18);
+}
+
+/* ======================================================
+   ICON
+====================================================== */
+
+.hotel-facility-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(212, 175, 55, 0.12);
+
+  color: #d4af37;
+
+  font-size: 36px;
+
+  transition: 0.35s;
+}
+
+.hotel-facility-card:hover .hotel-facility-icon {
+  background: #d4af37;
+  color: #0b1220;
+
+  transform: rotateY(180deg);
+}
+
+/* ======================================================
+   TEXT
+====================================================== */
+
+.hotel-facility-title {
+  color: #ffffff;
+
+  font-size: 22px;
+  font-weight: 600;
+
+  margin-bottom: 10px;
+}
+
+.hotel-facility-description {
+  color: #d1d5db;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+/* ======================================================
+   TABLET
+====================================================== */
+
+@media (max-width: 1200px) {
+
+  .hotel-facilities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+/* ======================================================
+   MOBILE
+====================================================== */
+
+@media (max-width: 768px) {
+
+  .hotel-amenities-section {
+    padding: 60px 25px;
+  }
+
+  .hotel-facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .hotel-amenities-title {
+    font-size: 32px;
+  }
+
+  .hotel-facility-card {
+    padding: 25px 15px;
+  }
+
+  .hotel-facility-icon {
+    width: 70px;
+    height: 70px;
+
+    font-size: 30px;
+  }
+
+  .hotel-facility-title {
+    font-size: 18px;
+  }
+
+}
+
+/* ======================================================
+   SMALL MOBILE
+====================================================== */
+
+@media (max-width: 480px) {
+
+  .hotel-facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotel-amenities-title {
+    font-size: 28px;
+  }
+
+  .hotel-amenities-subtitle {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .hotel-facility-card {
+    padding: 30px 20px;
+  }
+
+}

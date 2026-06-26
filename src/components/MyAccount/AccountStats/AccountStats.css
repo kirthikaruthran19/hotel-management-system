@@ -1,0 +1,51 @@
+.account-stats-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.account-stats-title {
+  color: #07111f;
+  margin-bottom: 25px;
+}
+
+.account-stat-item {
+  display: flex;
+  gap: 15px;
+
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  background: #f8f9fb;
+
+  border-radius: 12px;
+}
+
+.account-stat-item svg {
+  color: #d4af37;
+  font-size: 1.4rem;
+  margin-top: 3px;
+}
+
+.account-stat-item span {
+  display: block;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.account-stat-item strong {
+  color: #07111f;
+}
+
+@media (max-width: 768px) {
+  .account-profile-card,
+  .account-profile-info,
+  .account-stats-card {
+    padding: 20px;
+  }
+}

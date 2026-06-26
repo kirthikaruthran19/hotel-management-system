@@ -1,0 +1,86 @@
+.gr-section {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.gr-container {
+  width: 100%;
+  max-width: 1200px; /* keeps section compact */
+  margin: 0 auto;
+}
+
+.gr-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.gr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 360px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.gr-card {
+  background: #fff;
+  border: 3px solid #e9edf3;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 220px;
+  max-width: 360px;
+  transition: all 0.3s ease;
+}
+
+.gr-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.gr-review {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 15px 0 25px;
+  color: #475569;
+}
+
+.gr-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.gr-user h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.gr-user span {
+  font-size: 14px;
+}
+.gr-stars {
+  color: #d4a017;
+  font-size: 18px;
+  text-shadow: 0 0 2px rgba(212,160,23,0.4);
+}
+
+@media (max-width: 1024px) {
+  .gr-grid {
+    grid-template-columns: repeat(2, minmax(280px, 360px));
+  }
+}
+
+@media (max-width: 768px) {
+  .gr-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .gr-card {
+    width: 100%;
+    max-width: 420px;
+  }
+}

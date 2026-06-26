@@ -1,0 +1,46 @@
+.account-profile-info {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.account-info-title {
+  color: #07111f;
+  margin-bottom: 25px;
+}
+
+.account-info-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.account-info-item {
+  display: flex;
+  gap: 15px;
+
+  padding: 15px;
+
+  background: #f8f9fb;
+
+  border-radius: 12px;
+}
+
+.account-info-item svg {
+  color: #d4af37;
+  font-size: 1.2rem;
+  margin-top: 3px;
+}
+
+.account-info-item span {
+  display: block;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.account-info-item strong {
+  color: #07111f;
+}

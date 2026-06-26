@@ -1,0 +1,61 @@
+.booking-stats {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: 40px auto;
+
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.booking-stat-card {
+  background: #ffffff;
+
+  border-radius: 15px;
+
+  padding: 25px;
+
+  text-align: center;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.booking-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.booking-stat-card svg {
+  font-size: 2rem;
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.booking-stat-card h3 {
+  font-size: 1.8rem;
+  color: #07111f;
+}
+
+.booking-stat-card p {
+  color: #777;
+}
+
+@media (max-width: 1200px) {
+  .booking-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-stats {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,72 @@
+.card{
+  background:#0f1524;
+
+  border:1px solid rgba(212,175,55,.15);
+
+  border-radius:18px;
+
+  padding:22px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-bottom:20px;
+}
+
+.header h3{
+  color:white;
+}
+
+.header button{
+  background:transparent;
+
+  color:#d4af37;
+
+  border:1px solid rgba(212,175,55,.3);
+
+  padding:10px 15px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+}
+
+.activity{
+  display:flex;
+  gap:15px;
+
+  padding:14px 0;
+
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.icon{
+  width:45px;
+  height:45px;
+
+  border-radius:12px;
+
+  background:rgba(212,175,55,.1);
+
+  color:#d4af37;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:22px;
+}
+
+.content h4{
+  color:white;
+  font-size:15px;
+}
+
+.content p{
+  color:#9ca3af;
+  font-size:13px;
+  margin-top:5px;
+}

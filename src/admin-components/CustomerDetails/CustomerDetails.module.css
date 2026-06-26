@@ -1,0 +1,105 @@
+/* ==========================================
+   CUSTOMER DETAILS
+========================================== */
+
+.detailsCard {
+  background: #111827;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.detailsCard h3 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.profileSection {
+  text-align: center;
+}
+
+.profileSection img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileSection h2 {
+  color: white;
+  margin-top: 15px;
+}
+
+.vipBadge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 12px;
+  border-radius: 20px;
+
+  background: rgba(212,175,55,0.15);
+  color: #d4af37;
+}
+
+.profileSection p {
+  color: #d1d5db;
+  margin-top: 8px;
+}
+
+.location {
+  margin-top: 10px;
+  color: #9ca3af;
+
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.statBox {
+  background: #0b1220;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+.statBox svg {
+  color: #d4af37;
+  font-size: 20px;
+}
+
+.statBox span {
+  display: block;
+  color: #9ca3af;
+  margin-top: 10px;
+}
+
+.statBox h4 {
+  color: white;
+  margin-top: 8px;
+}
+
+.profileBtn {
+  width: 100%;
+  margin-top: 25px;
+  height: 50px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #d4af37;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width:768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}

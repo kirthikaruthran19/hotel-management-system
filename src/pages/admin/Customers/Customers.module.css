@@ -1,0 +1,98 @@
+/* ====================================
+   CUSTOMERS PAGE LAYOUT
+==================================== */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0b1220;
+  overflow: hidden;
+}
+
+/* ====================================
+   MAIN CONTENT
+==================================== */
+
+.mainContent {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ====================================
+   CONTENT GRID
+==================================== */
+
+.contentGrid {
+  width: 100%;
+  margin-top: 20px;
+  
+}
+
+/* ====================================
+   LEFT SECTION
+==================================== */
+
+.leftSection {
+  width: 100%;
+  min-width: 0;
+}
+
+
+
+/* ====================================
+   LARGE LAPTOP
+==================================== */
+
+@media (max-width: 1400px) {
+  .contentGrid {
+    grid-template-columns: 1fr 340px;
+  }
+}
+
+/* ====================================
+   TABLET
+==================================== */
+
+@media (max-width: 1200px) {
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .rightSection {
+    position: static;
+  }
+}
+
+/* ====================================
+   MOBILE
+==================================== */
+
+@media (max-width: 768px) {
+
+  .mainContent {
+    padding: 15px;
+  }
+
+  .contentGrid {
+    gap: 15px;
+    margin-top: 15px;
+  }
+}
+
+/* ====================================
+   SMALL MOBILE
+==================================== */
+
+@media (max-width: 480px) {
+
+  .mainContent {
+    padding: 12px;
+  }
+
+  .contentGrid {
+    gap: 12px;
+  }
+}

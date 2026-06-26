@@ -1,0 +1,51 @@
+.booking-tabs {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: 30px auto;
+
+  display: flex;
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+.booking-tab-btn {
+  border: none;
+
+  background: #ffffff;
+
+  padding: 14px 28px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 0.95rem;
+
+  font-weight: 500;
+
+  transition: 0.3s;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.booking-tab-btn:hover {
+  background: #d4af37;
+  color: #ffffff;
+}
+
+.booking-tab-active {
+  background: #07111f;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .booking-tabs {
+    justify-content: center;
+  }
+
+  .booking-tab-btn {
+    width: 100%;
+  }
+}

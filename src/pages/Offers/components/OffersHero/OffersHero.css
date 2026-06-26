@@ -1,0 +1,261 @@
+/* ===========================
+   OFFERS HERO SECTION
+=========================== */
+
+.offers-hero {
+    width: 100%;
+    height: 70vh;
+    /* instead of 100vh */
+    min-height: 550px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.offers-hero-overlay {
+    width: 100%;
+    height: 70vh;
+    min-height: 550px;
+    padding-left: 6%;
+
+    background: linear-gradient(to right,
+            rgba(0, 0, 0, 0.92) 0%,
+            rgba(0, 0, 0, 0.82) 35%,
+            rgba(0, 0, 0, 0.45) 60%,
+            rgba(0, 0, 0, 0.25) 100%);
+
+    display: flex;
+    align-items: center;
+}
+
+.offers-hero-content {
+    max-width: 800px;
+    padding-left: 8%;
+    padding-right: 20px;
+}
+
+/* Brand */
+
+.offers-hero-brand {
+    color: #d4af37;
+    font-size: 30px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Title */
+
+.offers-hero-title {
+    font-size: 50px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+}
+
+.offers-hero-title span {
+    display: block;
+    color: #d4af37;
+}
+
+/* Divider */
+
+.offers-hero-divider {
+    width: 260px;
+    height: 2px;
+    background: #d4af37;
+    margin-bottom: 30px;
+}
+
+/* Subtitle */
+
+.offers-hero-subtitle {
+    font-size: 35px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+}
+
+/* Description */
+
+.offers-hero-description {
+    font-size: 25px;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+
+.offers-hero-description span {
+    color: #d4af37;
+    font-weight: 700;
+}
+
+/* Button */
+
+.offers-hero-btn {
+    background: #d4af37;
+    color: #020a1e;
+    border: none;
+    padding: 18px 40px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+.offers-hero-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.4);
+}
+
+.offers-hero-btn span {
+    margin-left: 8px;
+}
+
+/* ===========================
+   LARGE LAPTOP
+=========================== */
+
+@media (max-width: 1400px) {
+    .offers-hero-title {
+        font-size: 5rem;
+    }
+}
+
+/* ===========================
+   LAPTOP
+=========================== */
+
+@media (max-width: 1024px) {
+    .offers-hero-content {
+        max-width: 600px;
+    }
+
+    .offers-hero-title {
+        font-size: 4.5rem;
+    }
+
+    .offers-hero-subtitle {
+        font-size: 1.8rem;
+    }
+
+    .offers-hero-description {
+        font-size: 1.6rem;
+    }
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width: 768px) {
+    .offers-hero {
+        min-height: 85vh;
+    }
+
+    .offers-hero-overlay {
+        min-height: 85vh;
+    }
+
+    .offers-hero-content {
+        padding: 0 30px;
+    }
+
+    .offers-hero-brand {
+        font-size: 0.85rem;
+        letter-spacing: 5px;
+    }
+
+    .offers-hero-title {
+        font-size: 3.5rem;
+    }
+
+    .offers-hero-divider {
+        width: 180px;
+    }
+
+    .offers-hero-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .offers-hero-description {
+        font-size: 1.3rem;
+    }
+
+   .offers-hero-btn {
+    padding: 14px 32px;
+    font-size: 17px;
+  }
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 576px) {
+    .offers-hero {
+        min-height: 75vh;
+    }
+
+    .offers-hero-overlay {
+        background: linear-gradient(rgba(0, 0, 0, 0.82),
+                rgba(0, 0, 0, 0.82));
+    }
+
+    .offers-hero-content {
+        padding: 0 20px;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .offers-hero-brand {
+        font-size: 0.8rem;
+        letter-spacing: 4px;
+    }
+
+    .offers-hero-title {
+        font-size: 2.6rem;
+    }
+
+    .offers-hero-divider {
+        width: 120px;
+        margin: 20px auto;
+    }
+
+    .offers-hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .offers-hero-description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .offers-hero-btn {
+    padding: 10px 22px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media (max-width: 360px) {
+    .offers-hero-title {
+        font-size: 2.2rem;
+    }
+
+    .offers-hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .offers-hero-description {
+        font-size: 0.9rem;
+    }
+}

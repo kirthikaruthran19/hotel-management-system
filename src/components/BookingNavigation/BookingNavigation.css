@@ -1,0 +1,309 @@
+/* ===========================
+   LUXURY MY BOOKINGS CTA
+   =========================== */
+
+.lux-booking-nav {
+  padding: 50px 20px 30px;
+}
+
+.lux-booking-nav-card {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+
+  padding: 45px 35px;
+
+  border-radius: 28px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(6, 17, 35, 0.98),
+      rgba(14, 30, 55, 0.98)
+    );
+
+  overflow: hidden;
+
+  border: 1px solid rgba(212, 160, 23, 0.25);
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.18),
+    0 10px 30px rgba(212, 160, 23, 0.08);
+
+  transition: all 0.4s ease;
+}
+
+.lux-booking-nav-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 35px 70px rgba(0, 0, 0, 0.22),
+    0 15px 40px rgba(212, 160, 23, 0.12);
+}
+
+/* Luxury Gold Glow */
+
+.lux-booking-nav-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: -120px;
+  left: -120px;
+
+  width: 260px;
+  height: 260px;
+
+  background: rgba(212, 160, 23, 0.12);
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+}
+
+.lux-booking-nav-card::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -120px;
+  right: -120px;
+
+  width: 240px;
+  height: 240px;
+
+  background: rgba(212, 160, 23, 0.08);
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+}
+
+/* Decorative Gold Line */
+
+.lux-booking-nav-card .gold-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 120px;
+  height: 3px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #d4a017,
+    transparent
+  );
+}
+
+.lux-booking-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.lux-booking-icon {
+  width: 78px;
+  height: 78px;
+
+  margin: 0 auto 22px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d4a017,
+      #f7d774
+    );
+
+  color: #08142d;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 30px;
+
+  box-shadow:
+    0 8px 20px rgba(212,160,23,0.25);
+
+  animation: luxuryFloat 3s ease-in-out infinite;
+}
+
+@keyframes luxuryFloat {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.lux-booking-content h2 {
+  color: #ffffff;
+
+  font-size: 2rem;
+  font-weight: 700;
+
+  margin-bottom: 12px;
+
+  letter-spacing: 0.5px;
+}
+
+.lux-booking-content p {
+  max-width: 520px;
+
+  margin: 0 auto;
+
+  color: rgba(255,255,255,0.78);
+
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Premium Button */
+
+.lux-booking-btn {
+  position: relative;
+
+  margin-top: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 34px;
+
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d4a017,
+      #f7d774
+    );
+
+  color: #08142d;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  overflow: hidden;
+
+  transition: all 0.35s ease;
+
+  box-shadow:
+    0 10px 25px rgba(212,160,23,0.25);
+}
+
+.lux-booking-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -120%;
+
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255,255,255,0.5),
+      transparent
+    );
+
+  transition: 0.7s;
+}
+
+.lux-booking-btn:hover::before {
+  left: 120%;
+}
+
+.lux-booking-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+
+  box-shadow:
+    0 15px 35px rgba(212,160,23,0.35);
+}
+
+.lux-booking-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.lux-booking-btn:hover svg {
+  transform: translateX(6px);
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+  .lux-booking-nav-card {
+    max-width: 650px;
+    padding: 40px 25px;
+  }
+
+  .lux-booking-content h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .lux-booking-nav {
+    padding: 40px 15px;
+  }
+
+  .lux-booking-nav-card {
+    padding: 35px 20px;
+    border-radius: 22px;
+  }
+
+  .lux-booking-icon {
+    width: 68px;
+    height: 68px;
+    font-size: 26px;
+  }
+
+  .lux-booking-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .lux-booking-content p {
+    font-size: 0.95rem;
+  }
+
+  .lux-booking-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+  .lux-booking-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .lux-booking-btn {
+    padding: 14px 24px;
+  }
+}

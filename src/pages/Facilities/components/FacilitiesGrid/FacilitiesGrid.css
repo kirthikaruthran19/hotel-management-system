@@ -1,0 +1,199 @@
+/* =====================================================
+   GRAND PALACE FACILITIES SECTION
+===================================================== */
+
+.gpg-section {
+  background: #081738;
+  padding: 80px 5%;
+}
+
+/* =====================================================
+   SECTION HEADING
+===================================================== */
+
+.gpg-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gpg-subtitle {
+  display: inline-block;
+  color: #d4af37;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.gpg-title {
+  color: #ffffff;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.gpg-highlight {
+  color: #d4af37;
+}
+
+/* =====================================================
+   GRID
+===================================================== */
+
+.gpg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.gpg-card {
+  position: relative;
+  overflow: hidden;
+  background: #0b1635;
+  border-radius: 18px;
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  transition: all .4s ease;
+}
+
+.gpg-card:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+  box-shadow: 0 15px 40px rgba(212,175,55,.18);
+}
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.gpg-image {
+  height: 240px;
+  overflow: hidden;
+}
+
+.gpg-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.gpg-card:hover .gpg-image img {
+  transform: scale(1.08);
+}
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.gpg-icon {
+  position: absolute;
+  top: 210px;
+  left: 25px;
+
+  width: 60px;
+  height: 60px;
+
+  background: #d4af37;
+  color: #081738;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+
+  border: 4px solid #081738;
+
+  z-index: 10;
+}
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.gpg-content {
+  padding: 45px 25px 25px;
+}
+
+.gpg-card-title {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.gpg-description {
+  color: #c8d1e0;
+  line-height: 1.7;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:1200px){
+
+  .gpg-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media (max-width:992px){
+
+  .gpg-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .gpg-title{
+    font-size:40px;
+  }
+
+}
+
+@media (max-width:768px){
+
+  .gpg-section{
+    padding:60px 20px;
+  }
+
+  .gpg-grid{
+    grid-template-columns:1fr;
+  }
+
+  .gpg-title{
+    font-size:34px;
+  }
+
+  .gpg-image{
+    height:220px;
+  }
+
+}
+
+@media (max-width:480px){
+
+  .gpg-title{
+    font-size:28px;
+  }
+
+  .gpg-card-title{
+    font-size:20px;
+  }
+
+  .gpg-description{
+    font-size:14px;
+  }
+
+}

@@ -1,0 +1,121 @@
+.rooms-hero {
+    height: 220px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+.rooms-hero-overlay {
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rooms-hero-content {
+    text-align: center;
+}
+
+/* Decorative Line */
+
+.hero-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+.hero-decoration span {
+    width: 90px;
+    height: 2px;
+    background: #d4af37;
+}
+
+.diamond {
+    width: 12px;
+    height: 12px;
+
+    border: 2px solid #d4af37;
+
+    transform: rotate(45deg);
+}
+
+/* Title */
+
+.rooms-hero-content h1 {
+    color: #ffffff;
+
+    font-size: 4rem;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+    font-family: Georgia, serif;
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 18px;
+}
+
+.breadcrumb span {
+    color: #ffffff;
+}
+
+.breadcrumb .active {
+    color: #d4af37;
+}
+
+.separator {
+    color: #d4af37;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+    .rooms-hero {
+        height: 180px;
+    }
+
+    .rooms-hero-content h1 {
+        font-size: 3rem;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .rooms-hero {
+        height: 160px;
+    }
+
+    .rooms-hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-decoration span {
+        width: 50px;
+    }
+
+    .breadcrumb {
+        font-size: 14px;
+    }
+}

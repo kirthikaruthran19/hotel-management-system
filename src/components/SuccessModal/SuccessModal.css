@@ -1,0 +1,168 @@
+.success-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.success-modal {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+}
+
+.success-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.success-icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #eaf8ed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-icon svg {
+  font-size: 70px;
+  color: #1ea64b;
+}
+
+.success-modal h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #07111f;
+}
+
+.success-message {
+  text-align: center;
+  color: #666;
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.success-booking-card {
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.booking-top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px;
+  background: #fafafa;
+}
+
+.booking-top-row span {
+  color: #666;
+}
+
+.booking-top-row h4 {
+  margin-top: 10px;
+  font-size: 30px;
+  color: #14883d;
+}
+
+.booking-info-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px 30px;
+  border-top: 1px solid #eee;
+}
+
+.booking-info-row svg {
+  color: #14883d;
+  font-size: 20px;
+}
+
+.booking-info-row span {
+  flex: 1;
+  color: #444;
+}
+
+.booking-info-row strong {
+  color: #07111f;
+}
+
+.paid {
+  color: #14883d;
+}
+
+.success-footer-text {
+  text-align: center;
+  color: #14883d;
+  font-weight: 600;
+  margin: 30px 0;
+}
+
+.success-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.view-booking-btn,
+.download-invoice-btn {
+  flex: 1;
+  height: 65px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.view-booking-btn {
+  background: #14883d;
+  color: white;
+  border: none;
+}
+
+.download-invoice-btn {
+  background: white;
+  color: #14883d;
+  border: 2px solid #14883d;
+}
+
+@media (max-width: 768px) {
+  .success-modal {
+    padding: 25px;
+  }
+
+  .success-modal h2 {
+    font-size: 30px;
+  }
+
+  .booking-top-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .success-actions {
+    flex-direction: column;
+  }
+}

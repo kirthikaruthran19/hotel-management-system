@@ -1,0 +1,70 @@
+.booking-special-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #eaeaea;
+  height: 100%;
+}
+
+.booking-special-title {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #07111f;
+}
+
+.booking-special-options {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.booking-special-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #444;
+  cursor: pointer;
+}
+
+.booking-special-option input {
+  width: 18px;
+  height: 18px;
+  accent-color: #d4af37;
+}
+
+.booking-special-textarea-box {
+  margin-top: 30px;
+}
+
+.booking-special-textarea-box label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #07111f;
+}
+
+.booking-special-textarea {
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.booking-special-textarea:focus {
+  border-color: #d4af37;
+}
+
+@media (max-width: 768px) {
+  .booking-special-section {
+    padding: 20px;
+  }
+
+  .booking-special-title {
+    font-size: 1.1rem;
+  }
+}

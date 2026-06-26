@@ -1,0 +1,119 @@
+.contact-cta {
+  background: #fff;
+  padding: 0 8% 100px;
+}
+
+.contact-cta-banner {
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.contact-cta-overlay {
+  background: linear-gradient(
+    rgba(15, 15, 15, 0.30),
+    rgba(15, 15, 15, 0.40)
+  );
+
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact-cta-overlay h2 {
+  color: #d4af37;
+  font-size: 50px;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 15px;
+}
+
+.contact-cta-overlay p {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.contact-cta-overlay button {
+  background: #d4af37;
+  color: #020a1e;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-cta-overlay button:hover {
+  transform: translateY(-3px);
+}
+
+/* Laptop */
+
+@media (max-width: 1200px) {
+  .contact-cta-overlay h2 {
+    font-size: 46px;
+  }
+
+  .contact-cta-overlay p {
+    font-size: 26px;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .contact-cta {
+    padding: 0 6% 80px;
+  }
+
+  .contact-cta-overlay {
+    padding: 70px 20px;
+  }
+
+  .contact-cta-overlay h2 {
+    font-size: 38px;
+  }
+
+  .contact-cta-overlay p {
+    font-size: 22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .contact-cta {
+    padding: 0 5% 60px;
+  }
+
+  .contact-cta-overlay {
+    padding: 50px 20px;
+  }
+
+  .contact-cta-overlay h2 {
+    font-size: 28px;
+  }
+
+  .contact-cta-overlay p {
+    font-size: 18px;
+  }
+
+  .contact-cta-overlay button {
+    padding: 10px 22px;
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .contact-cta-overlay h2 {
+    font-size: 24px;
+  }
+
+  .contact-cta-overlay p {
+    font-size: 16px;
+  }
+}

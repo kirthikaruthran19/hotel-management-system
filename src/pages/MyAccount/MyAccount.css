@@ -1,0 +1,100 @@
+.account-page {
+  min-height: 100vh;
+
+  background: #f8f9fb;
+}
+
+/* Main Section */
+
+.account-main-section {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: 50px auto;
+}
+
+/* Heading */
+
+.account-section-heading {
+  margin-bottom: 35px;
+}
+
+.account-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+
+  color: #07111f;
+
+  margin-bottom: 10px;
+}
+
+.account-section-subtitle {
+  color: #777777;
+
+  font-size: 1rem;
+}
+
+/* Grid Layout */
+
+.account-content-grid {
+  display: grid;
+
+  grid-template-columns:
+    280px
+    1fr
+    320px;
+
+  gap: 25px;
+
+  align-items: start;
+}
+
+/* Large Tablet */
+
+@media (max-width: 1200px) {
+  .account-content-grid {
+    grid-template-columns:
+      280px
+      1fr;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .account-main-section {
+    width: 95%;
+  }
+
+  .account-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .account-main-section {
+    margin: 40px auto;
+  }
+
+  .account-section-title {
+    font-size: 1.7rem;
+  }
+
+  .account-section-subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .account-section-title {
+    font-size: 1.5rem;
+  }
+
+  .account-section-subtitle {
+    font-size: 0.9rem;
+  }
+}

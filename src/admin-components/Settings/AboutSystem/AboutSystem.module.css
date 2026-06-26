@@ -1,0 +1,55 @@
+/* ====================================
+   ABOUT SYSTEM
+==================================== */
+
+.card {
+  background: #111827;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.card h2 {
+  color: white;
+}
+
+.card p {
+  color: #9ca3af;
+  margin: 6px 0 20px;
+}
+
+.infoBox {
+  background: #0b1220;
+  border: 1px solid rgba(212,175,55,0.1);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row span {
+  color: #9ca3af;
+}
+
+.row strong {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+}

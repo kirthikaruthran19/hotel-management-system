@@ -1,0 +1,28 @@
+.leadership-section {
+  padding: 60px 8%;
+  background: #f8f5ef;
+}
+
+.leadership-title {
+  text-align: center;
+  font-size: 40px;
+  color: #081120;
+  margin-bottom: 60px;
+  font-family: "Playfair Display", serif;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+@media (max-width: 992px) {
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-title {
+    font-size: 42px;
+  }
+}

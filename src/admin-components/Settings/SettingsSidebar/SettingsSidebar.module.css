@@ -1,0 +1,60 @@
+/* =====================================
+   SETTINGS SIDEBAR
+===================================== */
+
+.sidebarCard {
+  background: #111827;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.heading {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.menuList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menuItem {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+
+  padding: 15px;
+  border-radius: 12px;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menuItem:hover {
+  background: rgba(212,175,55,0.08);
+}
+
+.active {
+  background: rgba(212,175,55,0.12);
+  border: 1px solid rgba(212,175,55,0.25);
+}
+
+.icon {
+  color: #d4af37;
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+.menuItem h4 {
+  color: white;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.menuItem p {
+  color: #9ca3af;
+  font-size: 13px;
+}

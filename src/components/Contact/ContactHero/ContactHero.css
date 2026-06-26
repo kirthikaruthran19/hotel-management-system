@@ -1,0 +1,166 @@
+/* ==========================
+   CONTACT HERO
+========================== */
+
+.contact-hero {
+  width: 100%;
+  height: 50vh;
+  min-height: 300px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+.contact-hero-overlay {
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+  rgba(0, 0, 0, 0.25),
+  rgba(0, 0, 0, 0.35)
+);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 0 20px;
+}
+
+.contact-hero-content {
+  max-width: 900px;
+}
+
+.contact-hero-content h1 {
+  font-size: 40px;
+  color: #d4af37;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.contact-hero-content p {
+  font-size: 2rem;
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.contact-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.contact-breadcrumb span {
+  color: #ffffff;
+}
+
+.contact-breadcrumb .active {
+  color: #d4af37;
+}
+
+/* ==========================
+   LARGE LAPTOP
+========================== */
+
+@media (max-width: 1200px) {
+
+  .contact-hero {
+    height: 60vh;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 4.2rem;
+  }
+
+  .contact-hero-content p {
+    font-size: 1.7rem;
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+
+  .contact-hero {
+    height: 55vh;
+    min-height: 400px;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 3.5rem;
+  }
+
+  .contact-hero-content p {
+    font-size: 1.4rem;
+  }
+
+  .contact-breadcrumb {
+    font-size: 1rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .contact-hero {
+    height: 45vh;
+    min-height: 320px;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .contact-hero-content p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+
+  .contact-breadcrumb {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+  .contact-hero {
+    height: 40vh;
+    min-height: 280px;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-hero-content p {
+    font-size: 0.9rem;
+  }
+
+  .contact-breadcrumb {
+    font-size: 0.8rem;
+  }
+}

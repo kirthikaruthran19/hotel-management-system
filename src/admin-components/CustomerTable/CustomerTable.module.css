@@ -1,0 +1,446 @@
+/* ==========================================
+   CUSTOMER TABLE CARD
+========================================== */
+
+.tableCard {
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 18px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* ==========================================
+   TOP SECTION
+========================================== */
+
+.tableTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================
+   SEARCH BOX
+========================================== */
+
+.searchBox {
+  flex: 1;
+  min-width: 280px;
+  max-width: 420px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #0b1220;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 12px;
+
+  padding: 0 15px;
+}
+
+.searchBox svg {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.searchBox input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: white;
+  font-size: 14px;
+}
+
+.searchBox input::placeholder {
+  color: #9ca3af;
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.actions select {
+  height: 50px;
+  min-width: 180px;
+
+  background: #0b1220;
+  color: white;
+
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 12px;
+
+  padding: 0 15px;
+  outline: none;
+}
+
+.actions button {
+  height: 50px;
+  padding: 0 20px;
+
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 12px;
+
+  background: #0b1220;
+  color: #d1d5db;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.actions button:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+/* ==========================================
+   TABLE WRAPPER
+========================================== */
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+/* Scrollbar */
+
+.tableWrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tableWrapper::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+.tableWrapper::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.tableWrapper table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+}
+
+/* ==========================================
+   TABLE HEADER
+========================================== */
+
+.tableWrapper thead {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.tableWrapper th {
+  padding: 18px;
+  text-align: left;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+/* ==========================================
+   TABLE BODY
+========================================== */
+.tableWrapper th {
+  padding: 18px;
+  text-align: center;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #374151;
+
+  white-space: nowrap;
+}
+.tableWrapper td {
+  padding: 18px;
+  text-align: center;
+  border: 1px solid #374151;
+
+  color: #d1d5db;
+  font-size: 14px;
+
+  
+}
+.userInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.tableWrapper tbody tr {
+  transition: 0.3s ease;
+}
+
+.tableWrapper tbody tr:hover {
+  background: rgba(212,175,55,0.04);
+}
+
+/* ==========================================
+   USER INFO
+========================================== */
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.userInfo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 2px solid rgba(212,175,55,0.2);
+}
+
+/* ==========================================
+   BOOKING COUNT
+========================================== */
+
+.bookingCount {
+  color: #d4af37;
+  font-weight: 600;
+}
+
+/* ==========================================
+   TOTAL SPENT
+========================================== */
+
+.totalSpent {
+  color: #4ade80;
+  font-weight: 600;
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.actionBtns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.viewBtn {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 10px;
+
+  background: transparent;
+  color: #d4af37;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.viewBtn:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.deleteBtn {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(239,68,68,0.3);
+  border-radius: 10px;
+
+  background: transparent;
+  color: #ef4444;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.deleteBtn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* ==========================================
+   TABLE FOOTER
+========================================== */
+
+.tableFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 25px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footerText {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ==========================================
+   PAGINATION
+========================================== */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pageBtn {
+  width: 42px;
+  height: 42px;
+
+  background: #0b1220;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 10px;
+
+  color: white;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.pageBtn:hover {
+  border-color: #d4af37;
+}
+
+.activePage {
+  background: #d4af37;
+  color: black;
+  border-color: #d4af37;
+}
+
+/* ==========================================
+   LARGE TABLET
+========================================== */
+
+@media (max-width: 1200px) {
+
+  .tableTop {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchBox {
+    max-width: 100%;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions select {
+    flex: 1;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 992px) {
+
+  .tableCard {
+    padding: 15px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .actions button {
+    flex: 1;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .searchBox {
+    min-width: 100%;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .actions select,
+  .actions button {
+    width: 100%;
+  }
+
+  .tableFooter {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+  .tableCard {
+    padding: 12px;
+  }
+
+  .searchBox {
+    height: 46px;
+  }
+
+  .actions select,
+  .actions button {
+    height: 46px;
+  }
+
+  .footerText {
+    font-size: 13px;
+  }
+
+  .pageBtn {
+    width: 38px;
+    height: 38px;
+  }
+}

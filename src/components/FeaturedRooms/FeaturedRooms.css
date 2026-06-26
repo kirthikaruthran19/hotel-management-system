@@ -1,0 +1,393 @@
+/* ==========================
+   FEATURED ROOMS SECTION
+========================== */
+
+.featured-rooms {
+  padding: 60px 8%;
+  background: #f8f8f8;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header span {
+  color: #c9a227;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-header h2 {
+  margin-top: 10px;
+  font-size: 40px;
+  color: #111;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+}
+
+.divider {
+  width: 120px;
+  height: 3px;
+  background: #c9a227;
+  margin: 15px auto;
+  border-radius: 50px;
+}
+
+/* ==========================
+   ROOM GRID
+========================== */
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ==========================
+   ROOM CARD
+========================== */
+
+.room-card {
+  background: #fff !important;
+  border-radius: 20px;
+  overflow: visible;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.4s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.room-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.room-image img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+.room-card:hover .room-image img {
+  transform: scale(1.1);
+}
+
+/* ==========================
+   BADGE
+========================== */
+
+.room-badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #d4af37;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.room-content {
+  padding: 25px;
+  display:flex;
+  flex-direction:column;
+}
+
+.room-content h3 {
+  font-size: 1.8rem;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.room-content p {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* ==========================
+   ICONS
+========================== */
+
+.room-icons {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.room-footer1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.room-footer1 h4 {
+  font-size: 20px;
+  color: #111;
+  margin: 0;
+}
+
+.room-footer1 h4 span {
+  font-size: 16px;
+  color: #777;
+  font-weight: 400;
+}
+
+.room-footer1 button {
+  background: #d4af37;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.room-footer1 button:hover {
+  background: #b89020;
+}
+
+/* ==========================
+   VIEW ALL BUTTON
+========================== */
+
+.view-btn {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.view-btn button {
+  background: white;
+  border: 2px solid #ddd;
+  padding: 15px 35px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-btn button:hover {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: white;
+}
+.room-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.room-rating{
+    display:flex;
+    align-items:center;
+    gap:3px;
+    color:#d4af37;
+    font-size:14px;
+}
+
+.room-rating span{
+    color:#666;
+    margin-left:5px;
+}
+
+.room-features{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin:20px 0;
+    padding:15px 0;
+    border-top:1px solid #eee;
+    border-bottom:1px solid #eee;
+}
+
+.feature{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#555;
+    font-size:14px;
+}
+
+.feature svg{
+    color:#d4af37;
+}
+
+.price-section1 h4{
+    font-size:28px;
+    font-weight:700;
+    color:#111;
+    margin:0;
+}
+
+.price-section1 span{
+    color:#777;
+    font-size:17px;
+}
+
+.book-btn{
+    background:linear-gradient(135deg,#d4af37,#b8860b);
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.book-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(212,175,55,.3);
+}
+
+/* ==========================
+   LARGE SCREEN
+========================== */
+
+@media (max-width: 1200px) {
+  .rooms-grid {
+    gap: 20px;
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-header h2 {
+    font-size: 2.5rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .featured-rooms {
+    padding: 60px 5%;
+  }
+
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .section-header span{
+    font-size:16px;
+  }
+
+  .section-header h2 {
+    font-size: 32px;
+  }
+
+  .room-image img {
+    height: 220px;
+  }
+
+  .room-top{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .room-features{
+    grid-template-columns:1fr;
+  }
+
+  .room-footer1 {
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:15px;
+    width:100%;
+  }
+
+  .price-section1{
+    text-align:center;
+  }
+
+  .book-btn{
+    width:100%;
+    display:block;
+    text-align:center;
+    padding:15px;
+    font-size:16px;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 480px) {
+  .section-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .room-content {
+    padding: 20px;
+  }
+
+  .room-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .room-footer1 h4 {
+    font-size: 1.7rem;
+  }
+}
+.price-section1{
+  flex: 1;
+}
+
+.book-btn{
+  min-height: 50px;
+  white-space: nowrap;
+}
+
+@media (max-width:768px){
+
+  .room-footer1{
+    margin-top: 15px;
+  }
+
+  .price-section1{
+    width:100%;
+  }
+
+  .book-btn{
+    width:100%;
+    visibility:visible;
+    opacity:1;
+  }
+}
+

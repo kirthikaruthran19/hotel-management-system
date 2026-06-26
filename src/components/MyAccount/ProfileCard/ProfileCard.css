@@ -1,0 +1,70 @@
+.account-profile-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 30px 20px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.account-profile-avatar {
+  font-size: 6rem;
+  color: #d4af37;
+
+  margin-bottom: 20px;
+}
+
+.account-profile-name {
+  color: #07111f;
+  margin-bottom: 10px;
+}
+
+.account-profile-badge {
+  display: inline-block;
+
+  background: #fff3cd;
+  color: #856404;
+
+  padding: 8px 18px;
+
+  border-radius: 50px;
+
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.account-profile-completion {
+  margin-top: 25px;
+}
+
+.account-profile-completion p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.account-profile-progress {
+  width: 100%;
+  height: 10px;
+
+  background: #eeeeee;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.account-profile-progress-fill {
+  width: 100%;
+  height: 100%;
+
+  background: #d4af37;
+}
+
+.account-profile-completion span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}

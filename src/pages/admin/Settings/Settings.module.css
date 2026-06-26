@@ -1,0 +1,130 @@
+/* ==========================================
+   SETTINGS PAGE
+========================================== */
+
+.settingsPage {
+  display: flex;
+  min-height: 100vh;
+  background: #0b1220;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.mainContent {
+  flex: 1;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   SETTINGS LAYOUT
+========================================== */
+
+.settingsLayout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ==========================================
+   LEFT PANEL
+========================================== */
+
+.leftSection {
+  width: 100%;
+}
+
+/* ==========================================
+   RIGHT PANEL
+========================================== */
+
+.rightSection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ==========================================
+   MIDDLE GRID
+========================================== */
+
+.middleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ==========================================
+   BOTTOM GRID
+========================================== */
+
+.bottomGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ==========================================
+   LARGE LAPTOP
+========================================== */
+
+@media (max-width: 1400px) {
+
+  .middleGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottomGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1200px) {
+
+  .settingsLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .middleGrid,
+  .bottomGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .mainContent {
+    padding: 15px;
+  }
+
+  .settingsLayout {
+    gap: 15px;
+  }
+
+  .middleGrid,
+  .bottomGrid {
+    gap: 15px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+  .mainContent {
+    padding: 12px;
+  }
+}

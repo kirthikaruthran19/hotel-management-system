@@ -1,0 +1,65 @@
+.virtual-tour {
+  background: #081738;
+  padding: 0 5% 100px;
+}
+
+.tour-card {
+  background: linear-gradient(
+    90deg,
+    #07142f,
+    #0b214d
+  );
+
+  border: 1px solid rgba(212,175,55,.3);
+  border-radius: 24px;
+
+  padding: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.play-btn {
+  width: 120px;
+  height: 120px;
+
+  border: 2px solid #d4af37;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #d4af37;
+  font-size: 2rem;
+}
+
+.tour-content h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+  letter-spacing: 3px;
+}
+
+.tour-content p {
+  color: white;
+  line-height: 1.8;
+}
+
+.tour-btn {
+  padding: 18px 40px;
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@media(max-width:768px){
+
+  .tour-card{
+    flex-direction:column;
+    text-align:center;
+  }
+}

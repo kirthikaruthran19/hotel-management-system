@@ -1,0 +1,114 @@
+.account-edit-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.65);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+
+  padding: 20px;
+}
+
+.account-edit-modal {
+  width: 100%;
+  max-width: 650px;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.account-edit-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.account-edit-modal-header h2 {
+  color: #07111f;
+}
+
+.account-edit-modal-close {
+  border: none;
+  background: none;
+
+  font-size: 2rem;
+
+  cursor: pointer;
+}
+
+.account-edit-form {
+  display: grid;
+  gap: 20px;
+}
+
+.account-edit-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-edit-form-group label {
+  margin-bottom: 8px;
+  color: #07111f;
+  font-weight: 500;
+}
+
+.account-edit-form-group input {
+  height: 50px;
+
+  border: 1px solid #dddddd;
+
+  border-radius: 10px;
+
+  padding: 0 15px;
+
+  outline: none;
+}
+
+.account-edit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+
+  margin-top: 10px;
+}
+
+.account-edit-cancel-btn,
+.account-edit-save-btn {
+  border: none;
+
+  padding: 12px 24px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.account-edit-cancel-btn {
+  background: #f2f2f2;
+}
+
+.account-edit-save-btn {
+  background: #d4af37;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .account-edit-form-actions {
+    flex-direction: column;
+  }
+
+  .account-edit-cancel-btn,
+  .account-edit-save-btn {
+    width: 100%;
+  }
+}

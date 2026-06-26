@@ -1,0 +1,74 @@
+.booking-page {
+  width: 100%;
+  overflow-x: hidden;
+  background: #ffffff;
+}
+
+/* ========================================
+   GUEST INFO + ADDON WRAPPER
+======================================== */
+
+.booking-info-addon-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 25px;
+
+  padding: 0 20px 60px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 992px) {
+  .booking-info-addon-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+  .booking-info-addon-wrapper {
+    padding: 0 15px 50px;
+    gap: 20px;
+  }
+}
+
+.booking-request-coupon-grid {
+  max-width: 1400px;
+  margin: 60px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 992px) {
+  .booking-request-coupon-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.booking-summary-payment-grid {
+  max-width: 1400px;
+  margin: 60px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 992px) {
+  .booking-summary-payment-grid {
+    grid-template-columns: 1fr;
+  }
+}

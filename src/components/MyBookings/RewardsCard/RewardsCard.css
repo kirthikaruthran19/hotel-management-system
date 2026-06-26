@@ -1,0 +1,72 @@
+.booking-rewards-card {
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+
+  position: sticky;
+  top: 120px;
+}
+
+.booking-rewards-title {
+  color: #07111f;
+  margin-bottom: 15px;
+}
+
+.booking-rewards-points {
+  font-size: 2.2rem;
+  color: #d4af37;
+}
+
+.booking-rewards-member {
+  color: #777;
+  margin: 10px 0 20px;
+}
+
+.booking-rewards-progress {
+  width: 100%;
+  height: 10px;
+
+  background: #eeeeee;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.booking-rewards-progress-fill {
+  width: 75%;
+  height: 100%;
+
+  background: #d4af37;
+}
+
+.booking-rewards-next-level {
+  margin-top: 15px;
+  color: #777;
+}
+
+.booking-rewards-btn {
+  width: 100%;
+  margin-top: 20px;
+
+  height: 50px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #07111f;
+  color: white;
+
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .booking-rewards-card {
+    position: static;
+  }
+}

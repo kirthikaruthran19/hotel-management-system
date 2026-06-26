@@ -1,0 +1,75 @@
+.booking-addon-section {
+  padding: 40px 20px;
+}
+
+.booking-addon-container {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 30px;
+  height: 100%;
+}
+
+.booking-addon-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #07111f;
+  font-size: 22px;
+}
+
+.booking-addon-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-addon-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.booking-addon-item div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.booking-addon-item input {
+  width: 18px;
+  height: 18px;
+}
+
+.booking-addon-item strong {
+  color: #07111f;
+}
+
+.booking-addon-note {
+  margin-top: 35px;
+
+  background: #f5fff6;
+
+  border: 1px solid #dcefdc;
+
+  border-radius: 10px;
+
+  padding: 18px;
+}
+
+.booking-addon-note h4 {
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.booking-addon-note p {
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .booking-addon-container {
+    padding: 20px;
+  }
+}

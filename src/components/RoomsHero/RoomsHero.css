@@ -1,0 +1,230 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+/* ====================================
+   ROOMS HERO SECTION
+==================================== */
+
+.rooms-hero {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.rooms-overlay {
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.88) 0%,
+        rgba(0, 0, 0, 0.70) 35%,
+        rgba(0, 0, 0, 0.20) 100%
+    );
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 50px;
+}
+
+/* ===============================
+   LEFT CONTENT
+================================ */
+
+.rooms-content {
+    max-width: 600px;
+}
+
+.hero-tagline {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 5px;
+}
+
+.hero-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.1;
+
+    margin-bottom: 15px;
+}
+
+.bed-icon {
+    color: #d4af37;
+    font-size: 3.2rem;
+    flex-shrink: 0;
+}
+
+/* ===============================
+   DECORATIVE DIVIDER
+================================ */
+
+.hero-divider {
+    width: 390px;
+    height: 2px;
+    background: #d4af37;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.hero-divider::before,
+.hero-divider::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #d4af37;
+    border-radius: 50%;
+    top: -4px;
+}
+
+.hero-divider::before {
+    left: 0;
+}
+
+.hero-divider::after {
+    right: 0;
+}
+
+.hero-divider span {
+    position: absolute;
+    left: 50%;
+    top: -12px;
+    transform: translateX(-50%);
+    color: #d4af37;
+    font-size: 20px;
+}
+
+.hero-divider span::before {
+    content: "❖";
+}
+
+.hero-description {
+    color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 500px;
+}
+
+/* ===============================
+   GUARANTEE BADGE
+================================ */
+
+.guarantee-badge {
+    width: 160px;
+    height: 160px;
+
+    border: 2px dashed #d4af37;
+    border-radius: 20px;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #d4af37;
+}
+
+.guarantee-badge span {
+    font-size: 25px;
+    
+}
+
+.guarantee-badge p {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.guarantee-badge h4 {
+    font-size: 30px;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width: 992px) {
+
+    .rooms-hero {
+        height: 300px;
+    }
+
+    .rooms-overlay {
+        padding: 0 30px;
+    }
+
+    .hero-tagline {
+        font-size: 2rem;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .bed-icon {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .guarantee-badge {
+        display: none;
+    }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+
+    .rooms-hero {
+        height: 320px;
+    }
+
+    .rooms-overlay {
+        padding: 20px;
+    }
+
+    .hero-tagline {
+        font-size: 1.7rem;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+        gap: 10px;
+    }
+
+    .bed-icon {
+        font-size: 1.8rem;
+    }
+
+    .hero-divider {
+        width: 220px;
+    }
+
+    .hero-description {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+}

@@ -1,0 +1,138 @@
+/* ===== WHY BOOK WITH US ===== */
+
+.wbx-section {
+  padding: 60px 20px;
+}
+
+.wbx-container {
+  max-width: 1400px;
+  margin: auto;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.wbx-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #08142d;
+  margin-bottom: 15px;
+  font-family: "Playfair Display", serif;
+}
+
+.wbx-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #d4a017;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+
+.wbx-divider span {
+  width: 70px;
+  height: 1px;
+  background: #d4a017;
+}
+
+.wbx-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.wbx-card {
+  border: 1px solid #d4a017;
+  border-radius: 20px;
+  padding: 20px 20px;
+  text-align: center;
+  background: #fff;
+  transition: all 0.35s ease;
+}
+
+.wbx-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.wbx-icon {
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: #fff7e8;
+  color: #d4a017;
+  font-size: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wbx-card h3 {
+  color: #08142d;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.wbx-card p {
+  color: #64748b;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ===== Tablet ===== */
+
+@media (max-width: 992px) {
+
+  .wbx-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wbx-container {
+    padding: 40px 25px;
+  }
+
+  .wbx-title {
+    font-size: 2.3rem;
+  }
+}
+
+/* ===== Mobile ===== */
+
+@media (max-width: 768px) {
+
+  .wbx-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wbx-container {
+    padding: 30px 20px;
+  }
+
+  .wbx-title {
+    font-size: 2rem;
+  }
+
+  .wbx-card {
+    padding: 35px 20px;
+  }
+
+  .wbx-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 30px;
+  }
+
+  .wbx-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .wbx-card p {
+    font-size: 1rem;
+  }
+}

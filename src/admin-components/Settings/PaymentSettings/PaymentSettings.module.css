@@ -1,0 +1,77 @@
+/* ====================================
+   PAYMENT SETTINGS
+==================================== */
+
+.card {
+  background: #111827;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 18px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.card h2 {
+  color: white;
+}
+
+.card p {
+  color: #9ca3af;
+  margin: 6px 0 20px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  color: #d1d5db;
+}
+
+.field input {
+  height: 45px;
+  background: #0b1220;
+  border: 1px solid rgba(212,175,55,0.15);
+  border-radius: 10px;
+  padding: 0 12px;
+  color: white;
+}
+
+.toggleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toggleRow h4 {
+  color: white;
+  font-size: 14px;
+}
+
+.toggleRow span {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.content button {
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+  background: #d4af37;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+}

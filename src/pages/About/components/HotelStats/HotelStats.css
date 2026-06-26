@@ -1,0 +1,39 @@
+.stats-section {
+  padding: 60px 8%;
+  background: #020a1e;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 2px solid #d4af37;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.stats-card {
+  text-align: center;
+  padding: 40px 20px;
+  border-right: 2px solid rgba(212, 175, 55, 0.2);
+}
+
+.stats-card:last-child {
+  border-right: none;
+}
+
+.stats-card h3 {
+  color: #d4af37;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.stats-card p {
+  color: #ffffff;
+  font-size: 25px;
+}
+
+@media (max-width: 768px) {
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,127 @@
+/* ====================================
+   REVENUE OVERVIEW CARD
+==================================== */
+
+.revenueCard {
+  background: #111827;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h3 {
+  color: #fff;
+  font-size: 20px;
+}
+
+.header select {
+  background: #0f172a;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* =====================
+   DONUT CHART
+===================== */
+
+.chartWrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.chartCircle {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+      #22c55e 0deg 150deg,
+      #3b82f6 150deg 255deg,
+      #9333ea 255deg 325deg,
+      #f59e0b 325deg 360deg
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chartCenter {
+  width: 140px;
+  height: 140px;
+  background: #111827;
+  border-radius: 50%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.chartCenter h2 {
+  color: white;
+  font-size: 20px;
+}
+
+.chartCenter span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* =====================
+   LEGEND
+===================== */
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legendItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.legendItem p {
+  flex: 1;
+  color: white;
+  margin-left: 10px;
+}
+
+.legendItem strong {
+  color: white;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.upi {
+  background: #22c55e;
+}
+
+.card {
+  background: #3b82f6;
+}
+
+.bank {
+  background: #9333ea;
+}
+
+.wallet {
+  background: #f59e0b;
+}

@@ -1,0 +1,70 @@
+/* ====================================
+   PAYMENT METHODS
+==================================== */
+
+.methodsCard {
+  background: #111827;
+  border-radius: 18px;
+  border: 1px solid rgba(212,175,55,0.15);
+  padding: 20px;
+}
+
+.methodsCard h3 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.methodItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 10px;
+  background: rgba(212,175,55,0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #d4af37;
+}
+
+.left h4 {
+  color: white;
+  font-size: 14px;
+}
+
+.left p {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.methodItem strong {
+  color: #22c55e;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 20px;
+  padding-top: 15px;
+
+  border-top: 1px solid rgba(212,175,55,0.15);
+
+  color: white;
+}

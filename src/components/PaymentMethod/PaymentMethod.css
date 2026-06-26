@@ -1,0 +1,43 @@
+.booking-payment-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.booking-payment-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #07111f;
+  font-size: 22px;
+}
+
+.booking-payment-options {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+
+  cursor: pointer;
+}
+
+.booking-payment-option:last-child {
+  border-bottom: none;
+}
+
+.booking-payment-option input {
+  accent-color: #d4af37;
+}
+
+.booking-payment-option small {
+  display: block;
+  color: #777;
+  margin-top: 4px;
+}

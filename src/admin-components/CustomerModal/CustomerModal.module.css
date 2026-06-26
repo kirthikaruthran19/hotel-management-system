@@ -1,0 +1,116 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.75);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.modal {
+  width: 500px;
+  max-width: 95%;
+
+  background: #111827;
+
+  border: 1px solid rgba(212,175,55,.2);
+  border-radius: 20px;
+
+  padding: 30px;
+
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  background: transparent;
+  border: none;
+
+  color: white;
+  cursor: pointer;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.profile h2 {
+  color: white;
+  margin-top: 15px;
+}
+
+.vip {
+  display: inline-block;
+
+  margin-top: 10px;
+
+  padding: 5px 12px;
+
+  background: rgba(212,175,55,.15);
+
+  color: #d4af37;
+
+  border-radius: 30px;
+}
+
+.profile p {
+  color: #d1d5db;
+  margin-top: 10px;
+}
+
+.location {
+  color: #9ca3af;
+
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 10px;
+}
+
+.statsGrid {
+  margin-top: 25px;
+
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+
+  gap: 15px;
+}
+
+.box {
+  background: #0b1220;
+
+  border-radius: 12px;
+
+  padding: 15px;
+
+  text-align: center;
+}
+
+.box svg {
+  color: #d4af37;
+}
+
+.box span {
+  display: block;
+  color: #9ca3af;
+  margin-top: 10px;
+}
+
+.box h3 {
+  color: white;
+  margin-top: 10px;
+}

@@ -1,0 +1,73 @@
+.account-actions-section {
+  width: 90%;
+  max-width: 1400px;
+
+  margin: 0 auto 60px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+}
+
+.account-action-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.account-action-card:hover {
+  transform: translateY(-5px);
+}
+
+.account-action-icon {
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 175, 55, 0.15);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-action-icon svg {
+  font-size: 1.8rem;
+  color: #d4af37;
+}
+
+.account-action-content h3 {
+  color: #07111f;
+  margin-bottom: 8px;
+}
+
+.account-action-content p {
+  color: #777777;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .account-actions-section {
+    width: 95%;
+    grid-template-columns: 1fr;
+  }
+
+  .account-action-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}

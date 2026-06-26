@@ -1,0 +1,57 @@
+.booking-summary-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.booking-summary-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #07111f;
+  font-size: 22px;
+}
+
+.booking-summary-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.booking-summary-row span {
+  color: #555;
+}
+
+.booking-summary-row strong {
+  color: #07111f;
+}
+
+.booking-summary-discount strong {
+  color: #28a745;
+}
+
+.booking-summary-total {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-summary-total span {
+  color: #d4af37;
+  font-weight: 700;
+}
+
+.booking-summary-total h3 {
+  color: #d4af37;
+  font-size: 2rem;
+}

@@ -1,0 +1,119 @@
+/* =====================================================
+   ROOMS PAGE
+===================================================== */
+
+.rooms-page {
+    min-height: 100vh;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    position: relative;
+}
+
+/* =====================================================
+   DARK OVERLAY
+===================================================== */
+
+.rooms-page::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    z-index: 0;
+}
+
+.rooms-page > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* =====================================================
+   MAIN LAYOUT
+===================================================== */
+
+.rooms-content-wrapper {
+
+    width: 90%;
+    max-width: 1500px;
+
+    margin: 40px auto 80px;
+
+    display: grid;
+
+    grid-template-columns: 320px 1fr;
+
+    gap: 35px;
+
+    align-items: start;
+}
+
+/* =====================================================
+   FILTER SIDEBAR
+===================================================== */
+
+.room-filters {
+    height: fit-content;
+    overflow: visible;
+}
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.rooms-main-content {
+
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 992px) {
+
+    .rooms-content-wrapper {
+
+        width: 95%;
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .room-filters {
+
+        .room-filters {
+    width: 100%;
+}
+    }
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .rooms-content-wrapper {
+
+        width: 100%;
+
+        padding: 0 20px;
+
+        margin: 30px auto 60px;
+    }
+
+}
