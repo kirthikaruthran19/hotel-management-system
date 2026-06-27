@@ -16,46 +16,52 @@ function MyBookings() {
   const [bookings, setBookings] = useState([]);
   useEffect(() => {
 
-  const storedBookings =
-    JSON.parse(localStorage.getItem("bookings")) || [];
+    const storedBookings =
+      JSON.parse(localStorage.getItem("hotelBookings")) || [];
 
-  const formattedBookings = storedBookings.map((booking) => {
+    const formattedBookings = storedBookings.map((booking) => {
 
-    const roomPrice =
-      booking.room?.price ??
-      booking.room?.pricePerNight ??
-      0;
+      const roomPrice =
+        booking.room?.price ??
+        booking.room?.pricePerNight ??
+        0;
 
-    return {
-      id: booking.bookingId,
+      return {
 
-      roomName:
-        booking.room?.name ||
-        booking.room?.title ||
-        booking.room?.roomName ||
-        "Room",
+        id: booking.bookingId,
 
-      status:
-        booking.bookingStatus === "Confirmed"
-          ? "Upcoming"
-          : booking.bookingStatus || "Upcoming",
+        roomName:
+          booking.room?.name ||
+          booking.room?.title ||
+          booking.room?.roomName ||
+          "Room",
 
-      checkIn: booking.checkIn,
+        status:
+          booking.bookingStatus === "Completed"
+            ? "Completed"
+            : booking.bookingStatus === "Cancelled"
+              ? "Cancelled"
+              : "Upcoming",
 
-      checkOut: booking.checkOut,
+        checkIn: booking.checkIn,
 
-      guests: booking.guests,
+        checkOut: booking.checkOut,
 
-      amount: `₹${roomPrice.toLocaleString()}`,
+        guests: booking.guests,
 
-      paymentStatus: booking.paymentStatus,
-    };
+        amount: `₹${(booking.totalAmount || roomPrice).toLocaleString()}`,
 
-  });
+        paymentStatus: booking.paymentStatus,
 
-  setBookings(formattedBookings);
+      };
 
-}, []);
+    });
+
+    setBookings(formattedBookings);
+
+  }, []);
+
+
   return (
     <>
       <Navbar />
@@ -76,17 +82,17 @@ function MyBookings() {
           />
 
           <BookingTabs
-    filter={filter}
-    setFilter={setFilter}
-/>
+            filter={filter}
+            setFilter={setFilter}
+          />
 
           <BookingList
-  bookings={bookings}
-  setBookings={setBookings}
-  search={search}
-  filter={filter}
-  sort={sort}
-/>
+            bookings={bookings}
+            setBookings={setBookings}
+            search={search}
+            filter={filter}
+            sort={sort}
+          />
         </div>
       </main>
 
